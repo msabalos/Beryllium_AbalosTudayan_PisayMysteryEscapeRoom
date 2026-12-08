@@ -1,1 +1,0 @@
-# Beryllium_AbalosTudayan_PisayMysteryEscapeRoom
