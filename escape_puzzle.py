@@ -11,7 +11,7 @@ class EscapePuzzle(ABC):
     def get_status(self) -> bool:
         return self.__solved
 
-    def get_attempys(self) -> int:
+    def get_attempts(self) -> int:
         return self.__attempts 
 
     def is_correct(self, user_answer: str) -> bool:
